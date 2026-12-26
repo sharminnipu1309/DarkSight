@@ -37,8 +37,6 @@ $coreFiles = @(
     "popup.html",
     "popup.css",
     "popup.js",
-    "auth.html",
-    "auth.js",
     "styles.css",
     "rules.json",
     "adblock_rules.json"
@@ -57,12 +55,6 @@ foreach ($file in $coreFiles) {
 $logoDir = Join-Path $scriptRoot "logo"
 Get-ChildItem -LiteralPath $logoDir | Where-Object { $_.Name -match "^icon(16|48|128)\.png$" } | ForEach-Object {
     Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $stageDir "logo\$($_.Name)") -Force
-}
-
-# Copy lib folder (local Puter.js)
-$libDir = Join-Path $scriptRoot "lib"
-if (Test-Path -LiteralPath $libDir) {
-    Copy-Item -LiteralPath $libDir -Destination (Join-Path $stageDir "lib") -Recurse -Force
 }
 
 # Copy rulesets and web_accessible_resources
