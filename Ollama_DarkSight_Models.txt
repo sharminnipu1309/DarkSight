@@ -1,0 +1,62 @@
+================================================================================
+  DARKSIGHT - OLLAMA MODEL INSTALLATION COMMANDS
+================================================================================
+
+Open Command Prompt (cmd) or PowerShell, then copy and paste the commands below.
+
+--------------------------------------------------------------------------------
+1. QUICK ONE-LINE INSTALL (PULLS BOTH MODELS AUTOMATICALLY)
+--------------------------------------------------------------------------------
+Copy and run this single line to download both models:
+
+ollama pull deepseek-r1 && ollama pull qwen2.5vl
+
+
+--------------------------------------------------------------------------------
+2. INDIVIDUAL MODEL COMMANDS
+--------------------------------------------------------------------------------
+
+[A] TEXT DETECTION MODEL (TIER 2): DeepSeek-R1
+---------------------------------------------
+Standard Version (Default 7B - Best Reasoning):
+   ollama pull deepseek-r1
+
+Lightweight Version (1.5B - Super Fast, Great for Laptops / Low VRAM):
+   ollama pull deepseek-r1:1.5b
+
+
+[B] VISION MULTIMODAL MODEL (TIER 3): Qwen2.5-VL
+------------------------------------------------
+Standard Vision Model (Screenshots & Layout Analysis):
+   ollama pull qwen2.5vl
+
+
+--------------------------------------------------------------------------------
+3. VERIFY INSTALLED MODELS
+--------------------------------------------------------------------------------
+To confirm the models are installed and ready:
+
+ollama list
+
+You should see:
+- deepseek-r1 (or deepseek-r1:1.5b)
+- qwen2.5vl
+
+
+--------------------------------------------------------------------------------
+4. HOW TO CONNECT DARKSIGHT TO OLLAMA
+--------------------------------------------------------------------------------
+1. Make sure Ollama is running (check that the llama icon is in your Windows system tray).
+   - You can also start it manually from terminal: ollama serve
+   - Verify in your browser: open http://127.0.0.1:11434 (it should say "Ollama is running").
+
+2. In Chrome, click the DarkSight shield icon in your toolbar.
+3. Switch to the [⚙️ AI Models] tab at the top.
+4. Click the [💻 Ollama (Local)] button.
+5. Select:
+   - Text Detection Model (LLM): DeepSeek-R1
+   - Vision Multimodal Model (VLLM): Qwen2.5-VL
+   - Ollama Server Endpoint: http://127.0.0.1:11434
+6. Click [⚡ Test AI Connection].
+   - When it turns green with "✅ Connection Successful", your browser is 100% powered by local private AI!
+================================================================================

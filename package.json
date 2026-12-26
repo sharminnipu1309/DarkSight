@@ -11,16 +11,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tashfinn/DarkSight.git"
+    "url": "git+https://github.com/sharminnipu1309/DarkSight.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/tashfinn/DarkSight/issues"
+    "url": "https://github.com/sharminnipu1309/DarkSight/issues"
   },
-  "homepage": "https://github.com/tashfinn/DarkSight#readme",
+  "homepage": "https://github.com/sharminnipu1309/DarkSight#readme",
   "dependencies": {
     "csv-parser": "^3.2.1",
     "puppeteer": "^25.3.0",
